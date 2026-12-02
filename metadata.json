@@ -1,0 +1,6 @@
+{
+  "name": "EduSphere Pro",
+  "description": "One Platform. Every School. Multi-school management platform with role-based portals, attendance, fees, exams, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

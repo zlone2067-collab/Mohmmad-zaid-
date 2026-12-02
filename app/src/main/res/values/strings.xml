@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">EduSphere Pro</string>
+    <string name="app_tagline">One Platform. Every School.</string>
+    <string name="developed_by">Developed by Mohammad Zaid</string>
+    <string name="sign_in_title">Welcome to EduSphere Pro</string>
+    <string name="register_school_title">Register Your School</string>
+</resources>
